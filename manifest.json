@@ -1,0 +1,26 @@
+{
+  "name": "Perbras — Relatório de Visita Técnica",
+  "short_name": "RVT Perbras",
+  "description": "Relatório de Visita Técnica — Placa · Árvore de Natal · Antipoço · Locação",
+  "start_url": "./Relatorio_Visita_Tecnica.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a2c52",
+  "theme_color": "#1A89FD",
+  "orientation": "portrait-primary",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
